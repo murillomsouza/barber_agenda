@@ -1,12 +1,16 @@
 package barbearia;
 
+// HERANÇA: Barbeiro herda de Usuario
+// ABSTRAÇÃO: Barbeiro é obrigado a implementar os metodos da interface Agenda
 public class Barbeiro extends Usuario implements Agenda {
 
+    // ENCAPSULAMENTO: atributo privado
     private int id_barbeiro;
     private boolean ativo;
     private double preco;
     private int contato;
 
+    // HERANÇA: chamada ao construtor da superclasse
     public Barbeiro(String nome, String email, String senha, int id_barbeiro, double preco, int contato) {
         super(nome, email, senha);
         this.id_barbeiro = id_barbeiro;
@@ -15,6 +19,7 @@ public class Barbeiro extends Usuario implements Agenda {
         this.contato = contato;
     }
 
+    // POLIMORFISMO (SOBRESCRITA): redefinição do metodo da superclasse Usuario
     @Override
     public void exibirInformacoes() {
         System.out.println("--- Informações do Barbeiro ---");
@@ -36,11 +41,13 @@ public class Barbeiro extends Usuario implements Agenda {
         System.out.println("Barbeiro: Exibindo a sua lista de clientes...");
     }
 
+    // POLIMORFISMO (SOBRESCRITA): metodo da interface Agenda implementado
     @Override
     public void marcar_horario() {
         System.out.println("Barbeiro: Marcando novo horário na agenda...");
     }
 
+    // POLIMORFISMO (SOBRESCRITA)
     @Override
     public void desmarcar_horario() {
         System.out.println("Barbeiro: Desmarcando um horário na agenda...");

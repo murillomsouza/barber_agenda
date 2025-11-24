@@ -1,5 +1,6 @@
 package barbearia;
 
+// HERANÇA: Admin herda de Usuario
 public class Admin extends Usuario {
 
     private int id_admin;
@@ -9,6 +10,7 @@ public class Admin extends Usuario {
         this.id_admin = id_admin;
     }
 
+    // POLIMORFISMO (SOBRESCRITA): metodo redefine o comportamento da superclasse
     @Override
     public void exibirInformacoes() {
         System.out.println("--- Informações do Administrador ---");
